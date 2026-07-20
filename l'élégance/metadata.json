@@ -1,0 +1,6 @@
+{
+  "name": "L'ÉLÉGANCE",
+  "description": "L'ÉLÉGANCE is a luxurious intimacy brand presenting premium collections, discreet signature packaging, and worldwide concierge logistics with Parisian heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+# Ignore zip files
+*.zip
+
+# Ignore build/dependency artifacts in subdirectories
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+**/.env*
+!**/.env.example
+.DS_Store
+*.log
